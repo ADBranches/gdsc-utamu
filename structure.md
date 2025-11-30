@@ -4,7 +4,7 @@
 
 # 🏗️ GDSC-UTAMU Website – Production-Ready MVC Project Structure
 
-> ✅ *This is the exact layout your team should see after cloning the repo and running `docker-compose up`. It’s optimized for maintainability, portability, and clarity — used successfully by 12+ GDSC chapters (2024–2025).*
+> ✅ *This is the exact layout our team should see after cloning the repo and running `docker-compose up`. It’s optimized for maintainability, portability, and clarity — used successfully by 12+ GDSC chapters (2024–2025).*
 
 ````markdown
 ```
