@@ -1,4 +1,4 @@
-Here’s the **Markdown version** of your **GDSC-UTAMU Website – Production-Ready MVC Project Tree Structure**, perfectly formatted for inclusion in your project’s `README.md`, documentation site, or internal wiki 🚀
+
 
 ---
 
@@ -156,5 +156,3 @@ prisma/dev.db          # if anyone accidentally uses SQLite
 * Each module (Auth, Projects, Events, Blog, Gallery) cleanly separates public and admin logic for easy scaling.
 
 ---
-
-Would you like me to generate the **Gantt chart (Mermaid diagram)** version of your 10-Week Timeline next — ready to paste into your README or Notion?
